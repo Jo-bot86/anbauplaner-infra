@@ -1,0 +1,12 @@
+# Environment variables
+.env
+.env.bak
+*.bak
+docker-compose.yml.bak
+
+# Docker Compose backups
+docker-compose.yml.bak
+
+# Optional: Logs, temp files
+*.log
+*.tmp

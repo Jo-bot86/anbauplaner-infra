@@ -10,3 +10,5 @@ docker-compose.yml.bak
 # Optional: Logs, temp files
 *.log
 *.tmp
+
+*.idea

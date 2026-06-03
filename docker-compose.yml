@@ -16,7 +16,7 @@ services:
   backend:
     build:
       context: ../backend
-      dockerfile: Dockerfile.prod
+      dockerfile: Dockerfile
     container_name: anbauplaner_backend
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/anbauplaner
@@ -31,7 +31,7 @@ services:
   frontend:
     build:
       context: ../frontend
-      dockerfile: Dockerfile
+      dockerfile: Dockerfile.prod
       args:
         VITE_API_BASE_URL: "/api"
     container_name: anbauplaner_frontend
